@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Through My Lens | Marcel Qu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="logo" href="../../index.html">Marcel Qu</a>
+    <ul>
+      <li><a class="active" href="../../index.html">Work</a></li>
+      <li><a href="../../other.html">Games</a></li>
+      <li><a href="../../about.html">About</a></li>
+      <li><a href="../../about.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <p><a href="../../index.html">&larr; All work</a></p>
+      <p class="tag">Assignment 7</p>
+      <h1>Through My Lens</h1>
+      <div id="sketch" class="sketch-box"></div>
+      <p>A travel photography game in 3 chapters: Beijing, where I grew up, then Japan and New York. Walk with WASD, stand still in a photo ring to focus, then click to take the photo and see the real picture I took there.</p>
+      <p><a href="https://openprocessing.org/sketch/3049003" target="_blank">View on OpenProcessing</a></p>
+    </section>
+
+    <section class="reflection">
+      <h2>Reflection</h2>
+      <p>I made Through My Lens because I really like traveling and taking photos. One big reason I take so many photos is that I am afraid I will forget things. I have more than 80,000 photos in my album. I do not only take pictures of famous places. I also want to remember small details from my trips and everyday life.</p>
+      <p>For me, a photo can bring back a memory. When I look at it again, I might remember what happened that day, how I felt, or why I stopped to take that picture. Something that looks ordinary to someone else can be interesting to me. Once, in Guangzhou, I noticed a drainpipe with metal rings on it. It looked like the pipe had earrings and a nose ring. I also like patterns on bricks and the shapes of tree branches. Against the sky, branches sometimes look like dark lines drawn on a blue canvas. Taking photos has helped me pay more attention to these small things.</p>
+      <p>In my game, the player carries a camera and explores three scenes. The player has to stop, focus, and then click to take a photo. I wanted this action to connect with the way I slow down and notice something in real life. Flying homework and phone notifications interrupt the player. They represent things that can take my attention away from what is around me. At the end, the photos come together in an album.</p>
+      <h3>From gray box to final version</h3>
+      <p>The gray-box version used simple shapes for the character, photo locations, and moving obstacles. The game now has pixel backgrounds, a walking character, and an album. The controls use WASD and mouse clicks. Classes organize the character and distractions, and a switch statement controls the scenes.</p>
+      <h3>Playtest</h3>
+      <p>My friend tested an earlier version and finished all three scenes without my help. He said the instructions were clear. In that version, he recognized Tokyo from the train and cherry blossom tree before reading the city title. However, he thought the feedback when an obstacle hit the character could be clearer. The last scene was harder because more distractions could interrupt a photo.</p>
+      <p>I also tried looking at the game from a first-time player's point of view. I usually like to explore and try things before reading all the instructions. With that habit in mind, I noticed that a full focus bar could look like the photo was already taken, even though the player still needs to click. This does not mean every player would miss the prompt, but it made me think about how to make the next action easier to notice.</p>
+      <h3>Changes after the playtest</h3>
+      <p>After the playtest, I made the feedback clearer. Now when homework or a notification hits the character, the screen quickly goes out of focus for a moment, like a camera losing focus, and the character slows down.</p>
+      <p>I also felt that some of the original photo spots did not have a strong connection to my own memories. So I changed every scene to use my own photos. After the player takes a picture, my real photo shows up. The map stays simple and pixel-based, while the photo shows the real moment I kept.</p>
+      <h3>The 3 scenes</h3>
+      <p>The first scene is Beijing, the city where I lived until I was 18. I set it at sunset, because many of my photos there have that warm sunset light. I used a similar style to another pixel game I made before. On the left there is a palace roof, a red wall, and Shichahai. In the middle there is a hutong with a small bar, and on the right is the CBD with China Zun and the CCTV building. The photo spots are me by the lake at Shichahai, my reflection in a mirror covered with stickers in a small bar, and the CBD at sunset.</p>
+      <p>The second scene is Japan. I used soft greens and a calm red, like the colors in my photos from Kyoto, Nara and Uji. There is a river with a railing on the left, a torii and stone lanterns in the middle, and a grey, rainy Kyoto street on the right. The photo spots are matcha by the Uji River, a deer in Nara, and a rainy crossing in Kyoto.</p>
+      <p>The last scene is New York. The photo spots are light on the water, a small acorn, and a Halloween doorstep. I tried to give each scene its own layout and colors, so the three places do not feel the same.</p>
+      <h3>Next steps</h3>
+      <p>Next, I want to test the new version with more players and see if the new feedback really helps.</p>
+      <p>This project helped me explain why I take so many photos. Small details matter to me, and a photo can help me go back to a moment I might otherwise forget.</p>
+    </section>
+
+    <nav class="pager">
+      <span></span>
+      <a href="../data-portrait/index.html">Data Portrait &rarr;</a>
+    </nav>
+  </main>
+
+  <footer>Marcel Qu · Parsons School of Design · 2026</footer>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rain Drop Clock | Marcel Qu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="logo" href="../../index.html">Marcel Qu</a>
+    <ul>
+      <li><a class="active" href="../../index.html">Work</a></li>
+      <li><a href="../../other.html">Games</a></li>
+      <li><a href="../../about.html">About</a></li>
+      <li><a href="../../about.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <p><a href="../../index.html">&larr; All work</a></p>
+      <p class="tag">Assignment 3</p>
+      <h1>Rain Drop Clock</h1>
+      <div id="sketch" class="sketch-box"></div>
+      <p>A clock that measures 1 minute with rain. The water rises from the bottom and reaches its highest point after 60 seconds, then the minute starts again.</p>
+      <p><a href="https://openprocessing.org/sketch/3025304" target="_blank">View on OpenProcessing</a></p>
+    </section>
+
+    <section class="reflection">
+      <h2>Reflection</h2>
+      <p>My experimental clock shows time through rain and rising water. Raindrops fall from the top of the screen. As time passes, the water slowly gets deeper. When the water reaches its highest point, the cycle starts again. This clock does not show numbers. Instead, it lets people see time as something that collects. It makes me think about how small moments can add up.</p>
+      <h3>3 ideas</h3>
+      <p>I started with three ideas. My first idea was a rain clock. Rain would fall into a space, and the water level would rise over time. My second idea was a skin clock. Lines like wrinkles would slowly appear and become more crowded. My third idea was a tree ring clock. A new ring would appear as time passed.</p>
+      <p>I chose the rain clock because the change is easy to see. The falling rain also gives the clock movement, while the water shows how much time has passed. I wanted the beginning, middle, and end of the cycle to look different. I used millis() to track time and map() to change the height of the water. I also used an if statement to make a raindrop return to the top after it reaches the water.</p>
+      <h3>What I learned</h3>
+      <p>This assignment helped me think about time in a new way. A clock does not always need hands or numbers. Shapes, movement, and changes in a scene can also show time. I also learned that I need to test the work at different moments, because a clock should make sense throughout its whole cycle.</p>
+    </section>
+
+    <nav class="pager">
+      <a href="../exquisite-corpse/index.html">&larr; Exquisite Corpse</a>
+      <a href="../face-generator/index.html">Face Generator &rarr;</a>
+    </nav>
+  </main>
+
+  <footer>Marcel Qu · Parsons School of Design · 2026</footer>
+
+</body>
+</html>
